@@ -1,0 +1,28 @@
+# Local env files (examples are committed, real values are not)
+.env
+.env.local
+.env.*.local
+interview_prep
+
+# Python
+backend/.venv/
+backend/**/__pycache__/
+backend/**/*.pyc
+backend/.env
+backend/data
+backend/.env.docker
+
+# Node
+frontend/node_modules/
+frontend/.next/
+frontend/out/
+frontend/.env.local
+
+AlphaForge_AI_Context_and_Incremental_Plan.txt
+atlas-credentials.env
+# OS / IDE
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.log
